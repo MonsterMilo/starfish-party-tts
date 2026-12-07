@@ -1,0 +1,42 @@
+{
+  "name": "starfish-party-tts",
+  "display_name": "Party TTS",
+  "version": "1.0.0",
+  "description": "Sends party chat to a Discord channel for a TTS bot to read aloud.",
+  "prefix": "§9TTS",
+  "homepage": null,
+  "dependencies": [
+    {
+      "name": "hypixel-mod-api",
+      "version": null,
+      "optional": true
+    }
+  ],
+  "commands": [
+    {
+      "usage": "/pick [name]",
+      "description": "Reads this player's lines (no name: click your party members)"
+    },
+    {
+      "usage": "/setup",
+      "description": "Shows the setup steps"
+    },
+    {
+      "usage": "/status",
+      "description": "Shows if it's on, who is read and the last error"
+    },
+    {
+      "usage": "/test",
+      "description": "Posts a test line"
+    },
+    {
+      "usage": "/toggle [first]",
+      "description": "Turns sending on or off"
+    },
+    {
+      "usage": "/unpick <name>",
+      "description": "Stops reading this player's lines"
+    }
+  ],
+  "min_starfish_version": "0.1.0-beta.16"
+}
